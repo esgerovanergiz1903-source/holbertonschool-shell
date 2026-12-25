@@ -6,3 +6,4 @@
 - `2-bring_me_home`: changes the working directory to the user's home directory.
 - `3-listfiles`: displays cucurrent directory contents in a long format.
 - `3-listfiles`: displays current directory contents in a long format.
+- `4-listmorefiles`: displays current directory contentes including hidden files n a long format.
