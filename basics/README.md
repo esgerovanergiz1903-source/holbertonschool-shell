@@ -7,3 +7,4 @@
 - `3-listfiles`: displays cucurrent directory contents in a long format.
 - `3-listfiles`: displays current directory contents in a long format.
 - `4-listmorefiles`: displays current directory contentes including hidden files n a long format.
+- `5-listfilesdigitonly`: displays current directory contents in long format with hidden files and numeric user/group IDs.
