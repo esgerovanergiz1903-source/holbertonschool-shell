@@ -1,3 +1,1 @@
-Holberton School Shell
-
-Bash and shell scripting exercises.
+Holberton School shell basics repository.
