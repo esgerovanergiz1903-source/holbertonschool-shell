@@ -4,3 +4,4 @@
 - `1-confused_smiley`: Displays a confused smiley "(Ôo)'.
 - `1-confused_smiley`: Displays a confused smiley "(Ôo)'.
 - `1-confused_smiley`: Displays a confused smiley "(Ôo)'.
+- `1-confused_smiley`: Displays a confused smiley "(Ôo)'.
