@@ -7,3 +7,4 @@
 11-directories: counts directories and subdirectories, including hidden ones
 12-newest_files: displays the 10 newest files in the current directory
 13-unique: prints only the words that appear exactly once, sorted
+14-findthatword: displays lines containing "root" from /etc/passwd
